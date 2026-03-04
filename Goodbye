@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>萬鈞匯知中學小食部</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft JhengHei", sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        header {
+            background-color: #8B4513;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav {
+            background-color: #A0522D;
+            padding: 0.8rem;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .section-title {
+            font-size: 1.5rem;
+            color: #8B4513;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #8B4513;
+            padding-bottom: 0.5rem;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1rem;
+        }
+        .menu-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+        }
+        .item-name {
+            font-weight: bold;
+        }
+        .item-price {
+            color: #8B4513;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #8B4513;
+            color: white;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>萬鈞匯知中學小食部</h1>
+        <p>旅遊與款待科學生</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#snacks">零食類</a></li>
+            <li><a href="#hot-food">熟食類</a></li>
+            <li><a href="#drinks">飲品類</a></li>
+            <li><a href="#about">關於我們</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- 零食類 -->
+        <section id="snacks">
+            <h2 class="section-title">零食類</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="item-name">森永果汁糖</span><span class="item-price">$13</span></div>
+                <div class="menu-item"><span class="item-name">健達繽紛樂</span><span class="item-price">$13</span></div>
+                <div class="menu-item"><span class="item-name">品客薯片</span><span class="item-price">$13</span></div>
+                <div class="menu-item"><span class="item-name">朱古力豆</span><span class="item-price">$10</span></div>
+                <div class="menu-item"><span class="item-name">蝦條</span><span class="item-price">$7</span></div>
+                <div class="menu-item"><span class="item-name">樂一燒</span><span class="item-price">$5</span></div>
+                <div class="menu-item"><span class="item-name">OREO</span><span class="item-price">$4</span></div>
+                <div class="menu-item"><span class="item-name">旺旺厚燒海苔</span><span class="item-price">$4</span></div>
+                <div class="menu-item"><span class="item-name">小老板夾心紫菜+紫菜卷</span><span class="item-price">$3.5</span></div>
+                <div class="menu-item"><span class="item-name">超味魚片</span><span class="item-price">$4</span></div>
+                <div class="menu-item"><span class="item-name">包裝鷓鴣餅</span><span class="item-price">$4</span></div>
+                <div class="menu-item"><span class="item-name">30g小小酥</span><span class="item-price">$4</span></div>
+                <div class="menu-item"><span class="item-name">大發魚絲</span><span class="item-price">$4.5</span></div>
+                <div class="menu-item"><span class="item-name">可樂糖</span><span class="item-price">$11</span></div>
+                <div class="menu-item"><span class="item-name">百力滋</span><span class="item-price">$10</span></div>
+                <div class="menu-item"><span class="item-name">魚仔餅</span><span class="item-price">$8</span></div>
+                <div class="menu-item"><span class="item-name">型仔橡皮糖</span><span class="item-price">$8</span></div>
+                <div class="menu-item"><span class="item-name">法式多士</span><span class="item-price">$7</span></div>
+                <div class="menu-item"><span class="item-name">珍珍牛仔片</span><span class="item-price">$6</span></div>
+                <div class="menu-item"><span class="item-name">恐龍谷脆果</span><span class="item-price">$6</span></div>
+                <div class="menu-item"><span class="item-name">媽咪麵</span><span class="item-price">$3.5</span></div>
+                <div class="menu-item"><span class="item-name">朱古力批</span><span class="item-price">$3</span></div>
+                <div class="menu-item"><span class="item-name">阿華田</span><span class="item-price">$3</span></div>
+                <div class="menu-item"><span class="item-name">旺旺QQ糖</span><span class="item-price">$3</span></div>
+                <div class="menu-item"><span class="item-name">芝士圈</span><span class="item-price">$3</span></div>
+                <div class="menu-item"><span class="item-name">熱浪薯片 大</span><span class="item-price">$14</span></div>
+                <div class="menu-item"><span class="item-name">熱浪薯片 細</span><span class="item-price">$7</span></div>
+                <div class="menu-item"><span class="item-name">菲林卷糖</span><span class="item-price">$7</span></div>
+                <div class="menu-item"><span class="item-name">麥提莎 37g</span><span class="item-price">$10</span></div>
+                <div class="menu-item"><span class="item-name">珍寶珠</span><span class="item-price">$3.5</span></div>
+                <div class="menu-item"><span class="item-name">蘇打餅</span><span class="item-price">$3</span></div>
+                <div class="menu-item"><span class="item-name">芒果布甸</span><span class="item-price">$4</span></div>
+                <div class="menu-item"><span class="item-name">細豆腐花</span><span class="item-price">$4.5</span></div>
+            </div>
+        </section>
+
+        <!-- 熟食類 -->
+        <section id="hot-food" style="margin-top: 2rem;">
+            <h2 class="section-title">熟食類</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="item-name">三文治</span><span class="item-price">$14</span></div>
+                <div class="menu-item"><span class="item-name">手卷</span><span class="item-price">$13</span></div>
+                <div class="menu-item"><span class="item-name">香辣雞髀下脾</span><span class="item-price">$13</span></div>
+                <div class="menu-item"><span class="item-name">薯餅</span><span class="item-price">$8</span></div>
+                <div class="menu-item"><span class="item-name">午餐肉</span><span class="item-price">$4.5</span></div>
+                <div class="menu-item"><span class="item-name">腸仔</span><span class="item-price">$4</span></div>
+                <div class="menu-item"><span class="item-name">雞蛋</span><span class="item-price">$3.5</span></div>
+                <div class="menu-item"><span class="item-name">公仔碗麵（沙嗲牛肉麵）</span><span class="item-price">$14</span></div>
+                <div class="menu-item"><span class="item-name">合味道杯麵</span><span class="item-price">$13</span></div>
+                <div class="menu-item"><span class="item-name">印尼撈麵</span><span class="item-price">$12</span></div>
+                <div class="menu-item"><span class="item-name">五香肉丁</span><span class="item-price">$10</span></div>
+                <div class="menu-item"><span class="item-name">燒賣（6粒）</span><span class="item-price">$9</span></div>
+                <div class="menu-item"><span class="item-name">魚蛋（5粒）</span><span class="item-price">$9</span></div>
+                <div class="menu-item"><span class="item-name">豬柳漢堡</span><span class="item-price">$4</span></div>
+                <div class="menu-item"><span class="item-name">牛肉球</span><span class="item-price">$5</span></div>
+                <div class="menu-item"><span class="item-name">雞翼</span><span class="item-price">$6</span></div>
+                <div class="menu-item"><span class="item-name">珍珠雞</span><span class="item-price">$15</span></div>
+            </div>
+        </section>
+
+        <!-- 飲品類 -->
+        <section id="drinks" style="margin-top: 2rem;">
+            <h2 class="section-title">飲品類</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="item-name">雪碧（罐裝）</span><span class="item-price">$9</span></div>
+                <div class="menu-item"><span class="item-name">雪碧（樽裝）</span><span class="item-price">$9</span></div>
+                <div class="menu-item"><span class="item-name">提子（罐裝）</span><span class="item-price">$9</span></div>
+                <div class="menu-item"><span class="item-name">冰極檸檬茶（罐裝）</span><span class="item-price">$9</span></div>
+                <div class="menu-item"><span class="item-name">可樂（罐裝）</span><span class="item-price">$6</span></div>
+                <div class="menu-item"><span class="item-name">清涼爽</span><span class="item-price">$8</span></div>
+                <div class="menu-item"><span class="item-name">細水</span><span class="item-price">$12</span></div>
+                <div class="menu-item"><span class="item-name">大水</span><span class="item-price">$13</span></div>
+                <div class="menu-item"><span class="item-name">咖啡（樽裝）</span><span class="item-price">$11</span></div>
+                <div class="menu-item"><span class="item-name">水動樂（樽裝）</span><span class="item-price">$8</span></div>
+                <div class="menu-item"><span class="item-name">可樂（樽裝）</span><span class="item-price">$7</span></div>
+                <div class="menu-item"><span class="item-name">維他奶+麥精（樽裝）</span><span class="item-price">$6</span></div>
+                <div class="menu-item"><span class="item-name">朱古力奶</span><span class="item-price">$7</span></div>
+                <div class="menu-item"><span class="item-name">包裝紙包寶</span><span class="item-price">$8</span></div>
+                <div class="menu-item"><span class="item-name">維他紙包飲品</span><span class="item-price">$11</span></div>
+                <div class="menu-item"><span class="item-name">果汁（250ml）</span><span class="item-price">$11</span></div>
+                <div class="menu-item"><span class="item-name">維他奶、麥精、燕麥奶（250ml）</span><span class="item-price">$9</span></div>
+                <div class="menu-item"><span class="item-name">奶類（250ml）</span><span class="item-price">$11</span></div>
+                <div class="menu-item"><span class="item-name">紙包全部飲品（330ml）</span><span class="item-price">$11</span></div>
+                <div class="menu-item"><span class="item-name">維他樽裝飲品</span><span class="item-price">$10</span></div>
+                <div class="menu-item"><span class="item-name">可樂樽裝汽水（全部）</span><span class="item-price">$13</span></div>
+                <div class="menu-item"><span class="item-name">全部罐裝飲品</span><span class="item-price">$9</span></div>
+                <div class="menu-item"><span class="item-name">鴻福堂雪梨茶樽裝</span><span class="item-price">$9</span></div>
+                <div class="menu-item"><span class="item-name">冰紅茶樽裝</span><span class="item-price">$9</span></div>
+                <div class="menu-item"><span class="item-name">道地飲品（罐裝）</span><span class="item-price">$9</span></div>
+                <div class="menu-item"><span class="item-name">道地飲品（樽裝）</span><span class="item-price">$13</span></div>
+            </div>
+        </section>
+
+        <!-- 關於我們 -->
+        <section id="about" style="margin-top: 2rem;">
+            <h2 class="section-title">關於我們</h2>
+            <p>萬鈞匯知中學小食部由旅遊與款待科學生負責營運，提供多樣化的零食、熟食及飲品，為師生提供美味又實惠的選擇。</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 萬鈞匯知中學小食部 | 旅遊與款待科學生</p>
+    </footer>
+</body>
+</html>
